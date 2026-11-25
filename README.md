@@ -1,6 +1,6 @@
 # QuHPC 2027
 
-**Workshop on Quantum-HPC Use Cases and Hybrid-pipeline Performance Characterization**
+**The 1st Workshop on Quantum-HPC Use Cases and Hybrid-pipeline Performance Characterization**
 
 Held in conjunction with [SCA2027](https://sca27.sc-asia.org/) (SupercomputingAsia 2027), Singapore, 1-4 March 2027.
 
